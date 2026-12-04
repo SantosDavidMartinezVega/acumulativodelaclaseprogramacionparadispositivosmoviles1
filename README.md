@@ -1,2 +1,2 @@
-# acumulativodelaclaseprogramacionparadispositivosmoviles1
-app.para justificar acumulados
+# proyectodelaclaseprogramacionparadispositivosmoviles1
+app.para justificar el protecto
